@@ -5,7 +5,7 @@ using namespace std;
 
 int main() {
     vector<int> numeros;
-     int numero;
+    int numero;
     int soma = 0;
 
     cout << "Escreva quaisqueres numeros (0 para terminar):" << "\n";
